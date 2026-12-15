@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="../Logo-Box.png" alt="TechUrja Logo" width="220" />
+
 # TechUrja
 
 ### Turning Industrial Challenges into Scalable Solutions
